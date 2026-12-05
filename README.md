@@ -57,7 +57,6 @@ I'm looking for a **6-month PFE internship starting February 2027**.
 ## 📊 GitHub activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ahmad-bensalah&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmad-bensalah&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 </p>
 
