@@ -9,15 +9,20 @@
   </a>
 </p>
 
+<!-- Profile Views Counter -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ahmad-bensalah&base=400&style=flat-square&color=0EA5E9" alt="Profile views counter"/>
+</p>
+
 <p align="center">
   <a href="https://www.linkedin.com/in/ahmad-bensalah"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:ahmad.bensalah.contact@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/PFE%202027-Available%20🇫🇷%20🇨🇭%20🇳🇱%20🇩🇪-22c55e?style=for-the-badge" alt="Available for PFE 2027"/>
 </p>
 
-<br>
+---
 
-## 👋 About me
+### ✦ About Me
 
 I'm a **Data Engineering student** passionate about building scalable data platforms, reliable pipelines, and modern data infrastructure.
 
@@ -31,38 +36,100 @@ I enjoy connecting data engineering, infrastructure automation, and machine lear
 
 I'm looking for a **6-month PFE internship starting February 2027**.
 
-<br>
+---
 
-## ⚡ Tech Stack
+### ✦ Tech Stack
+
+<div align="center">
+<table>
+  <tr>
+    <td width="230"><b>🏗️&nbsp; Data Engineering</b></td>
+    <td><img src="https://skillicons.dev/icons?i=kafka,hadoop,postgres,mongodb" height="40" alt="Kafka · Spark · Iceberg · Trino · Hive · NiFi · MinIO · Superset"/><br/><sub>Kafka · Spark · Iceberg · Trino · Hive · NiFi · MinIO · Superset</sub></td>
+  </tr>
+  <tr>
+    <td width="230"><b>🔄&nbsp; DataOps & Orchestration</b></td>
+    <td><img src="https://skillicons.dev/icons?i=py,githubactions,gitlab,jenkins" height="40" alt="Airflow · Data Pipelines · Workflow Orchestration · Data Integration · CI/CD"/><br/><sub>Airflow · Data Pipelines · Workflow Orchestration · Data Integration · CI/CD</sub></td>
+  </tr>
+  <tr>
+    <td width="230"><b>☁️&nbsp; Cloud & Infrastructure</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,azure,gcp,kubernetes,docker" height="40" alt="AWS · Azure · GCP · Kubernetes · Docker · CloudStack · Proxmox · Longhorn"/><br/><sub>AWS · Azure · GCP · Kubernetes · Docker · CloudStack · Proxmox · Longhorn</sub></td>
+  </tr>
+  <tr>
+    <td width="230"><b>⚙️&nbsp; DevOps & IaC</b></td>
+    <td><img src="https://skillicons.dev/icons?i=terraform,ansible,githubactions,jenkins,gitlab" height="40" alt="Terraform · OpenTofu · Ansible · Helm · ArgoCD · GitHub Actions · Jenkins · GitLab CI"/><br/><sub>Terraform · OpenTofu · Ansible · Helm · ArgoCD · GitHub Actions · Jenkins · GitLab CI</sub></td>
+  </tr>
+  <tr>
+    <td width="230"><b>🤖&nbsp; MLOps & Agentic AI</b></td>
+    <td><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,py" height="40" alt="Kubeflow · KServe · MLflow · LangChain · LangGraph · n8n · CrewAI · MCP"/><br/><sub>Kubeflow · KServe · MLflow · LangChain · LangGraph · n8n · CrewAI · MCP</sub></td>
+  </tr>
+  <tr>
+    <td width="230"><b>🔭&nbsp; Observability & Security</b></td>
+    <td><img src="https://skillicons.dev/icons?i=prometheus,grafana" height="40" alt="Prometheus · Grafana · OpenTelemetry · Trivy · SonarQube · Vault · Kyverno · Istio"/><br/><sub>Prometheus · Grafana · OpenTelemetry · Trivy · SonarQube · Vault · Kyverno · Istio</sub></td>
+  </tr>
+  <tr>
+    <td width="230"><b>💻&nbsp; Languages & Frameworks</b></td>
+    <td><img src="https://skillicons.dev/icons?i=py,bash,java,fastapi,django,spring,angular" height="40" alt="Python · SQL · Bash · Java · FastAPI · Django · Spring Boot · Angular"/><br/><sub>Python · SQL · Bash · Java · FastAPI · Django · Spring Boot · Angular</sub></td>
+  </tr>
+</table>
+</div>
+
+---
+
+### ✦ Selected Projects
+
+<!-- Replace REPO-NAME, project names and descriptions with your own projects -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>DATA ENGINEERING</b></sub><br/>
+      <a href="https://github.com/ahmad-bensalah/REPO-NAME"><b>Project name</b></a><br/>
+      One-line description of the project.<br/>
+      <sub>Kafka · Spark · Iceberg · Trino</sub>
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>DATAOPS</b></sub><br/>
+      <a href="https://github.com/ahmad-bensalah/REPO-NAME"><b>Project name</b></a><br/>
+      One-line description of the project.<br/>
+      <sub>Airflow · MinIO · Superset</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>DEVOPS</b></sub><br/>
+      <a href="https://github.com/ahmad-bensalah/REPO-NAME"><b>Project name</b></a><br/>
+      One-line description of the project.<br/>
+      <sub>Kubernetes · ArgoCD · Helm</sub>
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>INFRASTRUCTURE</b></sub><br/>
+      <a href="https://github.com/ahmad-bensalah/REPO-NAME"><b>Project name</b></a><br/>
+      One-line description of the project.<br/>
+      <sub>Terraform · Ansible · Proxmox</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>MLOPS</b></sub><br/>
+      <a href="https://github.com/ahmad-bensalah/REPO-NAME"><b>Project name</b></a><br/>
+      One-line description of the project.<br/>
+      <sub>Kubeflow · KServe · MLflow</sub>
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>AGENTIC AI</b></sub><br/>
+      <a href="https://github.com/ahmad-bensalah/REPO-NAME"><b>Project name</b></a><br/>
+      One-line description of the project.<br/>
+      <sub>LangGraph · CrewAI · MCP</sub>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,terraform,ansible,python,bash,git,aws,azure" height="48" alt="Tech row 1"/>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=gcp,prometheus,grafana,githubactions,jenkins,pytorch,tensorflow,fastapi,kafka" height="48" alt="Tech row 2"/>
-  <img src="assets/airflow.svg" height="48" alt="Airflow"/>
+  <a href="https://github.com/ahmad-bensalah?tab=repositories"><b>See more projects on my GitHub →</b></a>
 </p>
 
-| Category | Technologies |
-|:--|:--|
-| **Data Engineering & Data Platforms** | Apache Kafka · Apache Spark · Apache Iceberg · Trino · Hive · Apache NiFi · MinIO · Superset |
-| **DataOps & Pipeline Orchestration** | Apache Airflow · Data Pipelines · Workflow Orchestration · Data Integration · CI/CD · Workflow Automation |
-| **Cloud & Data Infrastructure** | AWS · Azure · GCP · Kubernetes · Docker · Apache CloudStack · Proxmox · Longhorn |
-| **DevOps & Infrastructure as Code** | Terraform · OpenTofu · Ansible · Helm · ArgoCD · GitHub Actions · Jenkins · GitLab CI |
-| **MLOps & Agentic AI** | Kubeflow · KServe · MLflow · LangChain · LangGraph · n8n · CrewAI · MCP |
-| **Observability, Security & Networking** | Prometheus · Grafana · OpenTelemetry · Trivy · SonarQube · Vault · Kyverno · Istio |
-| **Languages & Frameworks** | Python · SQL · Bash · Java · FastAPI · Django · Spring Boot · Angular |
+---
 
-<br>
-
-## 📊 GitHub activity
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs?username=ahmad-bensalah&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-    height="170"
-    alt="Most used programming languages"
-  />
-</p>
+### ✦ GitHub Activity
 
 <p align="center">
   <img
@@ -72,9 +139,9 @@ I'm looking for a **6-month PFE internship starting February 2027**.
   />
 </p>
 
-<br>
+---
 
-## 🎓 Education
+### ✦ Education
 
 **Engineering Degree in Data Engineering**: Faculty of Sciences of Sfax, Tunisia · *Expected 2027*
 <p>
