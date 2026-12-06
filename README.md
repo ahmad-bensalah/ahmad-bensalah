@@ -6,25 +6,7 @@
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=I+build+scalable+data+platforms+and+pipelines;Data+Engineering+%C2%B7+DataOps+%C2%B7+Data+Infrastructure;DevOps+%7C+MLOps+%7C+Cloud-native+automation;Seeking+6-month+PFE+%E2%80%94+February+2027" alt="Typing animation"/>
-  </a>## 📊 GitHub activity
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs?username=ahmad-bensalah&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-    height="170"
-    alt="Most used programming languages"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=ahmad-bensalah&theme=tokyonight&hide_border=true"
-    height="170"
-    alt="GitHub contribution streak"
-  />
-</p>
-
-<br>
+  </a>
 </p>
 
 <p align="center">
