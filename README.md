@@ -43,32 +43,28 @@ I'm looking for a **6-month PFE internship starting February 2027**.
 <div align="center">
 <table>
   <tr>
-    <td width="230"><b>🏗️&nbsp; Data Engineering</b></td>
-    <td><img src="https://skillicons.dev/icons?i=kafka,hadoop" height="40" alt="Kafka · Spark · Iceberg · Trino · Hive · NiFi · MinIO · Superset"/><br/><sub>Kafka · Spark · Iceberg · Trino · Hive · NiFi · MinIO · Superset</sub></td>
+    <td width="230"><b>Data Engineering & DataOps</b></td>
+    <td><img src="./assets/icons/data-engineering.svg" height="40" alt="Kafka · Spark · Iceberg · Trino · Hive · NiFi · Airflow · Superset"/><br/><sub>Kafka · Spark · Iceberg · Trino · Hive · NiFi · Airflow · Superset</sub></td>
   </tr>
   <tr>
-    <td width="230"><b>🔄&nbsp; DataOps & Orchestration</b></td>
-    <td><img src="./assets/airflow.svg" height="40" alt="Airflow"/> <img src="https://skillicons.dev/icons?i=githubactions,jenkins" height="40" alt="Airflow · Data Pipelines · Workflow Orchestration · Data Integration · CI/CD"/><br/><sub>Airflow · Data Pipelines · Workflow Orchestration · Data Integration · CI/CD</sub></td>
+    <td width="230"><b>Cloud & Infrastructure</b></td>
+    <td><img src="./assets/icons/cloud-infra.svg" height="40" alt="AWS · Azure · GCP · Kubernetes · Docker · Proxmox · Longhorn · MinIO"/><br/><sub>AWS · Azure · GCP · Kubernetes · Docker · Proxmox · Longhorn · MinIO</sub></td>
   </tr>
   <tr>
-    <td width="230"><b>☁️&nbsp; Cloud & Infrastructure</b></td>
-    <td><img src="https://skillicons.dev/icons?i=aws,azure,gcp,kubernetes,docker" height="40" alt="AWS · Azure · GCP · Kubernetes · Docker · CloudStack · Proxmox · Longhorn"/><br/><sub>AWS · Azure · GCP · Kubernetes · Docker · CloudStack · Proxmox · Longhorn</sub></td>
+    <td width="230"><b>DevOps & IaC</b></td>
+    <td><img src="./assets/icons/devops-iac.svg" height="40" alt="Terraform · OpenTofu · Ansible · Helm · ArgoCD · GitHub Actions · Jenkins · GitLab CI"/><br/><sub>Terraform · OpenTofu · Ansible · Helm · ArgoCD · GitHub Actions · Jenkins · GitLab CI</sub></td>
   </tr>
   <tr>
-    <td width="230"><b>⚙️&nbsp; DevOps & IaC</b></td>
-    <td><img src="https://skillicons.dev/icons?i=terraform,ansible,githubactions,jenkins,gitlab" height="40" alt="Terraform · OpenTofu · Ansible · Helm · ArgoCD · GitHub Actions · Jenkins · GitLab CI"/><br/><sub>Terraform · OpenTofu · Ansible · Helm · ArgoCD · GitHub Actions · Jenkins · GitLab CI</sub></td>
+    <td width="230"><b>MLOps & AI</b></td>
+    <td><img src="./assets/icons/mlops-ai.svg" height="40" alt="Kubeflow · KServe · MLflow · PyTorch · TensorFlow · LangChain · LangGraph · MCP"/><br/><sub>Kubeflow · KServe · MLflow · PyTorch · TensorFlow · LangChain · LangGraph · MCP</sub></td>
   </tr>
   <tr>
-    <td width="230"><b>🤖&nbsp; MLOps & Agentic AI</b></td>
-    <td><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,py" height="40" alt="Kubeflow · KServe · MLflow · PyTorch · TensorFlow · LangChain · LangGraph · n8n · CrewAI · MCP"/><br/><sub>Kubeflow · KServe · MLflow · PyTorch · TensorFlow · LangChain · LangGraph · n8n · CrewAI · MCP</sub></td>
+    <td width="230"><b>Observability & Security</b></td>
+    <td><img src="./assets/icons/observability-security.svg" height="40" alt="Prometheus · Grafana · OpenTelemetry · Trivy · SonarQube · Vault · Kyverno · Istio"/><br/><sub>Prometheus · Grafana · OpenTelemetry · Trivy · SonarQube · Vault · Kyverno · Istio</sub></td>
   </tr>
   <tr>
-    <td width="230"><b>🔭&nbsp; Observability & Security</b></td>
-    <td><img src="https://skillicons.dev/icons?i=prometheus,grafana" height="40" alt="Prometheus · Grafana · OpenTelemetry · Trivy · SonarQube · Vault · Kyverno · Istio"/><br/><sub>Prometheus · Grafana · OpenTelemetry · Trivy · SonarQube · Vault · Kyverno · Istio</sub></td>
-  </tr>
-  <tr>
-    <td width="230"><b>💻&nbsp; Languages & Frameworks</b></td>
-    <td><img src="https://skillicons.dev/icons?i=py,bash,java,fastapi,django,spring,angular" height="40" alt="Python · SQL · Bash · Java · FastAPI · Django · Spring Boot · Angular"/><br/><sub>Python · SQL · Bash · Java · FastAPI · Django · Spring Boot · Angular</sub></td>
+    <td width="230"><b>Languages & Frameworks</b></td>
+    <td><img src="./assets/icons/languages.svg" height="40" alt="Python · SQL · Bash · Java · FastAPI · Django · Spring Boot · Angular"/><br/><sub>Python · SQL · Bash · Java · FastAPI · Django · Spring Boot · Angular</sub></td>
   </tr>
 </table>
 </div>
