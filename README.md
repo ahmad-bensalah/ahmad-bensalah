@@ -30,7 +30,7 @@ My main interests lie in **Data Engineering and DataOps**, with a focus on desig
 
 Through my internships and engineering projects, I've gained hands-on experience with **data pipelines, workflow orchestration, distributed systems, Kubernetes, Infrastructure as Code, GitOps, and CI/CD**.
 
-I'm also exploring **DevOps and MLOps**, particularly cloud-native infrastructure, machine learning platforms, and the deployment and management of AI workloads.
+I'm also exploring **DevOps and MLOps**, particularly cloud-native infrastructures, machine learning platforms, and the deployment and management of AI workloads.
 
 I enjoy connecting data engineering, infrastructure automation, and machine learning to transform complex requirements into **automated, scalable, and maintainable engineering solutions**.
 
