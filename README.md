@@ -44,11 +44,11 @@ I'm looking for a **6-month PFE internship starting February 2027**.
 <table>
   <tr>
     <td width="230"><b>🏗️&nbsp; Data Engineering</b></td>
-    <td><img src="https://skillicons.dev/icons?i=kafka,hadoop,postgres,mongodb" height="40" alt="Kafka · Spark · Iceberg · Trino · Hive · NiFi · MinIO · Superset"/><br/><sub>Kafka · Spark · Iceberg · Trino · Hive · NiFi · MinIO · Superset</sub></td>
+    <td><img src="https://skillicons.dev/icons?i=kafka,hadoop" height="40" alt="Kafka · Spark · Iceberg · Trino · Hive · NiFi · MinIO · Superset"/><br/><sub>Kafka · Spark · Iceberg · Trino · Hive · NiFi · MinIO · Superset</sub></td>
   </tr>
   <tr>
     <td width="230"><b>🔄&nbsp; DataOps & Orchestration</b></td>
-    <td><img src="https://skillicons.dev/icons?i=py,githubactions,gitlab,jenkins" height="40" alt="Airflow · Data Pipelines · Workflow Orchestration · Data Integration · CI/CD"/><br/><sub>Airflow · Data Pipelines · Workflow Orchestration · Data Integration · CI/CD</sub></td>
+    <td><img src="./assets/airflow.svg" height="40" alt="Airflow"/> <img src="https://skillicons.dev/icons?i=githubactions,jenkins" height="40" alt="Airflow · Data Pipelines · Workflow Orchestration · Data Integration · CI/CD"/><br/><sub>Airflow · Data Pipelines · Workflow Orchestration · Data Integration · CI/CD</sub></td>
   </tr>
   <tr>
     <td width="230"><b>☁️&nbsp; Cloud & Infrastructure</b></td>
@@ -60,7 +60,7 @@ I'm looking for a **6-month PFE internship starting February 2027**.
   </tr>
   <tr>
     <td width="230"><b>🤖&nbsp; MLOps & Agentic AI</b></td>
-    <td><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,py" height="40" alt="Kubeflow · KServe · MLflow · LangChain · LangGraph · n8n · CrewAI · MCP"/><br/><sub>Kubeflow · KServe · MLflow · LangChain · LangGraph · n8n · CrewAI · MCP</sub></td>
+    <td><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,py" height="40" alt="Kubeflow · KServe · MLflow · PyTorch · TensorFlow · LangChain · LangGraph · n8n · CrewAI · MCP"/><br/><sub>Kubeflow · KServe · MLflow · PyTorch · TensorFlow · LangChain · LangGraph · n8n · CrewAI · MCP</sub></td>
   </tr>
   <tr>
     <td width="230"><b>🔭&nbsp; Observability & Security</b></td>
@@ -77,54 +77,55 @@ I'm looking for a **6-month PFE internship starting February 2027**.
 
 ### ✦ Selected Projects
 
-<!-- Replace REPO-NAME, project names and descriptions with your own projects -->
 <table>
   <tr>
     <td width="50%" valign="top">
-      <sub><b>DATA ENGINEERING</b></sub><br/>
-      <a href="https://github.com/ahmad-bensalah/REPO-NAME"><b>Project name</b></a><br/>
-      One-line description of the project.<br/>
-      <sub>Kafka · Spark · Iceberg · Trino</sub>
-    </td>
-    <td width="50%" valign="top">
-      <sub><b>DATAOPS</b></sub><br/>
-      <a href="https://github.com/ahmad-bensalah/REPO-NAME"><b>Project name</b></a><br/>
-      One-line description of the project.<br/>
-      <sub>Airflow · MinIO · Superset</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub><b>DEVOPS</b></sub><br/>
-      <a href="https://github.com/ahmad-bensalah/REPO-NAME"><b>Project name</b></a><br/>
-      One-line description of the project.<br/>
-      <sub>Kubernetes · ArgoCD · Helm</sub>
-    </td>
-    <td width="50%" valign="top">
-      <sub><b>INFRASTRUCTURE</b></sub><br/>
-      <a href="https://github.com/ahmad-bensalah/REPO-NAME"><b>Project name</b></a><br/>
-      One-line description of the project.<br/>
-      <sub>Terraform · Ansible · Proxmox</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <sub><b>MLOPS</b></sub><br/>
-      <a href="https://github.com/ahmad-bensalah/REPO-NAME"><b>Project name</b></a><br/>
-      One-line description of the project.<br/>
-      <sub>Kubeflow · KServe · MLflow</sub>
+      <a href="https://github.com/ahmad-bensalah/KubeOlive"><b>KubeOlive</b></a><br/>
+      Self-hosted Charmed Kubeflow MLOps platform on Proxmox with multi-tenant isolation.<br/>
+      <sub>Kubeflow · Terraform · Ansible · Longhorn · MinIO</sub>
     </td>
+    <td width="50%" valign="top">
+      <sub><b>AIOPS</b></sub><br/>
+      <a href="https://github.com/ahmad-bensalah/ABS-Agent"><b>ABS-Agent</b></a><br/>
+      LLM agent that investigates Kubernetes alerts and proposes fixes as GitOps PRs.<br/>
+      <sub>Python · Kubernetes · Prometheus · GitOps</sub>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <sub><b>AGENTIC AI</b></sub><br/>
-      <a href="https://github.com/ahmad-bensalah/REPO-NAME"><b>Project name</b></a><br/>
-      One-line description of the project.<br/>
-      <sub>LangGraph · CrewAI · MCP</sub>
+      <a href="https://github.com/ahmad-bensalah/Aegis"><b>Aegis</b></a><br/>
+      Secure multi-tenant RAG and agent platform with verified citations and an MCP server.<br/>
+      <sub>Python · FastAPI · RAG · MCP</sub>
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>PLATFORM ENGINEERING</b></sub><br/>
+      <a href="https://github.com/ahmad-bensalah/DevAIPortal"><b>DevAIPortal</b></a><br/>
+      Conversational developer platform that turns natural language into Kubernetes blueprints.<br/>
+      <sub>Helm · ArgoCD · Kyverno · TypeScript</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>DEVSECOPS</b></sub><br/>
+      <a href="https://github.com/ahmad-bensalah/DevSecOps-Platform"><b>DevSecOps Platform</b></a><br/>
+      CKS-hardened Kubernetes platform with GitOps and policy enforcement.<br/>
+      <sub>Kubernetes · Ansible · Vagrant · Vault · Kyverno</sub>
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>DATA INFRASTRUCTURE</b></sub><br/>
+      <a href="https://github.com/ahmad-bensalah/Hadoop_HA_IaC"><b>Hadoop HA IaC</b></a><br/>
+      Fully automated high-availability Hadoop cluster (HDFS + YARN).<br/>
+      <sub>Hadoop · Vagrant · Ansible</sub>
     </td>
   </tr>
 </table>
 
 <p align="center">
   <a href="https://github.com/ahmad-bensalah?tab=repositories"><b>See more projects on my GitHub →</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://ahmad-bensalah.com/"><b>Portfolio →</b></a>
 </p>
 
 ---
@@ -144,15 +145,10 @@ I'm looking for a **6-month PFE internship starting February 2027**.
 ### ✦ Education
 
 **Engineering Degree in Data Engineering**: Faculty of Sciences of Sfax, Tunisia · *Expected 2027*
-<p>
-I'm looking for a <b>6-month PFE internship starting February 2027</b> in Data Engineering, DataOps, Data Platform, DevOps or MLOps.
-</p>
 
-<br>
-
+---
 
 <h3 align="center">Let's build something reliable together</h3>
-
 
 <br>
 
