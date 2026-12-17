@@ -56,7 +56,7 @@ I'm looking for a **6-month PFE internship starting February 2027**.
   </tr>
   <tr>
     <td width="230"><b>MLOps & AI</b></td>
-    <td><img src="./assets/icons/mlops-ai.svg?v=4" height="56" alt="Kubeflow · KServe · MLflow · PyTorch · TensorFlow · LangChain · LangGraph · MCP"/></td>
+    <td><img src="./assets/icons/mlops-ai.svg?v=5" height="56" alt="Kubeflow · KServe · MLflow · PyTorch · TensorFlow · LangChain · LangGraph · MCP"/></td>
   </tr>
   <tr>
     <td width="230"><b>Observability & Security</b></td>
