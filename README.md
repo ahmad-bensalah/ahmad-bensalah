@@ -44,7 +44,7 @@ I'm looking for a **6-month PFE internship starting February 2027**.
 <table>
   <tr>
     <td width="230"><b>Data Engineering & DataOps</b></td>
-    <td><img src="./assets/icons/data-engineering.svg?v=4" height="56" alt="Kafka · Spark · Iceberg · Trino · Hive · NiFi · Airflow · Superset"/></td>
+    <td><img src="./assets/icons/data-engineering.svg?v=5" height="56" alt="Kafka · Spark · Iceberg · Trino · Hive · NiFi · Airflow · Superset"/></td>
   </tr>
   <tr>
     <td width="230"><b>Cloud & Infrastructure</b></td>
