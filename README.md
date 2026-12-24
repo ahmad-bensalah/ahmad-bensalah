@@ -76,6 +76,34 @@ I'm looking for a **6-month PFE internship starting February 2027**.
 <table>
   <tr>
     <td width="50%" valign="top">
+      <sub><b>DATA ENGINEERING</b></sub><br/>
+      <a href="https://github.com/ahmad-bensalah/SolarSkies"><b>SolarSkies</b></a><br/>
+      PV data lakehouse, batch and stream: live and historical solar data, bronze to gold.<br/>
+      <sub>Delta Lake · SeaweedFS · Redpanda · DuckDB · Superset</sub>
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>FINOPS</b></sub><br/>
+      <a href="https://github.com/ahmad-bensalah/CostCast"><b>CostCast</b></a><br/>
+      Forecasts Azure spend per site, flags anomalies with their cause and finds savings.<br/>
+      <sub>dbt · DuckDB · StatsForecast · FastAPI · OpenTofu</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>PLATFORM ENGINEERING</b></sub><br/>
+      <a href="https://github.com/ahmad-bensalah/Wayfinder"><b>Wayfinder</b></a><br/>
+      Internal developer portal: catalogue, TechDocs and self-service templates on Kubernetes.<br/>
+      <sub>Backstage · Argo CD · Gitea · Kind · Helm</sub>
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>AGENTIC AI</b></sub><br/>
+      <a href="https://github.com/ahmad-bensalah/Regula"><b>Regula</b></a><br/>
+      Control layer for LLM multi-agent systems: protocols, commitments and sanctions.<br/>
+      <sub>Python · FIPA-ACL · MOISE+ · LLM agents</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <sub><b>MLOPS</b></sub><br/>
       <a href="https://github.com/ahmad-bensalah/KubeOlive"><b>KubeOlive</b></a><br/>
       Self-hosted Charmed Kubeflow MLOps platform on Proxmox with multi-tenant isolation.<br/>
